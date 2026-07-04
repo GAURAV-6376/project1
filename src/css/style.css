@@ -1,0 +1,41 @@
+.root{
+    -fx-background-color:#F4F7FB;
+    -fx-padding:40;
+}
+
+.title{
+
+    -fx-font-size:34px;
+    -fx-font-weight:bold;
+    -fx-text-fill:#155EEF;
+
+}
+
+.menuButton{
+
+    -fx-pref-width:250;
+    -fx-pref-height:90;
+
+    -fx-font-size:18;
+
+    -fx-font-weight:bold;
+
+    -fx-background-color:white;
+
+    -fx-background-radius:12;
+
+    -fx-border-radius:12;
+
+    -fx-border-color:#D0D7E2;
+
+    -fx-cursor:hand;
+
+}
+
+.menuButton:hover{
+
+    -fx-background-color:#EFF6FF;
+
+    -fx-border-color:#155EEF;
+
+}
